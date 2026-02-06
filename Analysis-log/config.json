@@ -1,0 +1,26 @@
+{
+  "analysis_log": {
+    "enabled": true,
+    "log_level": "info",
+    "output_dir": "./output",
+    "retention_days": 30,
+    "auto_backup": true
+  },
+  "skills": {
+    "log_analyzer": {
+      "enabled": true,
+      "max_file_size": "100MB",
+      "supported_formats": [".log", ".txt", ".json", ".xml"]
+    },
+    "data_analyzer": {
+      "enabled": true,
+      "max_rows": 1000000,
+      "supported_formats": [".csv", ".xlsx", ".json"]
+    },
+    "report_generator": {
+      "enabled": true,
+      "template_dir": "./templates",
+      "output_formats": [".md", ".pdf", ".html"]
+    }
+  }
+}
